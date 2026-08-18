@@ -1,25 +1,185 @@
-# 💫 About Me:
-🔭 I’m currently working on Full Stack Web Development projects.<br><br>👯 I’m looking to collaborate on innovative web applications and open-source projects.<br><br>🤝 I’m looking for help with scalable backend architectures and cloud technologies.<br><br>🌱 I’m currently learning MERN Stack, DSA in java, and exploring AI/ML.<br><br>💬 Ask me about HTML, CSS, JavaScript, C++, Java, and Web Development.<br><br>⚡ Fun fact: I believe consistency beats intensity when it comes to learning programming.
+<div align="center">
 
+# Hi, I'm Yuvraj Singh 👋
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/yuvraj-singh-1a889a321) 
-[![LeetCode](https://img.shields.io/badge/LeetCode-%23FFA116.svg?logo=LeetCode&logoColor=black)](https://leetcode.com/u/Yuvraj_0911/)
+### Full Stack Developer | MERN | DSA | Building Real-World Projects
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Yuvraj0904&theme=ocean_dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Yuvraj0904&theme=ocean_dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Yuvraj0904&theme=ocean_dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+<p>
+  <a href="https://github.com/Yuvraj0904">
+    <img src="https://komarev.com/ghpvc/?username=Yuvraj0904&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views">
+  </a>
+</p>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<p>
+  <a href="https://linkedin.com/in/yuvraj-singh-1a889a321">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="https://leetcode.com/u/Yuvraj_0911/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode">
+  </a>
+  <a href="https://github.com/Yuvraj0904">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+</p>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Yuvraj0904&limit=5&theme=dark&combine_all_yearly_contributions=true)
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=Yuvraj0904&icon=0&color=7)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 👨‍💻 About Me
+
+I'm a Computer Science student focused on becoming a strong **Full Stack Developer** and software engineer.
+
+- 🔭 Currently building **full-stack web applications**
+- 🌱 Working with the **MERN stack**
+- 🧠 Practicing **DSA and problem solving**, with Java as my preferred language 
+- 🚀 Building progressively larger projects to strengthen my development skills
+- 🤖 Exploring **AI/ML** alongside web development
+- ⚙️ Interested in backend development, REST APIs, authentication, databases, and real-time applications
+
+> **Consistency beats intensity. Build, solve, learn, repeat.**
+
+---
+
+## 🛠️ Tech Stack
+
+### Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,cpp,js,python" alt="Languages">
+</p>
+
+### Frontend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap" alt="Frontend">
+</p>
+
+### Backend & Database
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" alt="Backend and Database">
+</p>
+
+### Tools & Technologies
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode" alt="Tools">
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT">
+  <img src="https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socket.io&logoColor=white" alt="Socket.IO">
+  <img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white" alt="Mongoose">
+  <img src="https://img.shields.io/badge/REST%20API-02569B?style=for-the-badge" alt="REST API">
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+### 💬 Real-Time Chat App
+
+A full-stack real-time chat application built to practice authentication, database integration, REST APIs, and real-time communication.
+
+**Tech:** React, Node.js, Express.js, MongoDB, Socket.IO, JWT
+
+- Real-time messaging
+- User authentication
+- Persistent chat data
+- Full-stack client/server architecture
+- Deployed project
+
+### 🎓 CampusCode
+
+A student-focused platform where students can share coding projects, hackathons, and technical content.
+
+**Tech:** React, Node.js, Express.js, MongoDB, JWT, Cloudinary
+
+The project focuses on authentication, posts, comments, likes, categories/tags, search, profiles, image uploads, and student-oriented features.
+
+
+### 🔐 MERN Authentication System
+
+An authentication-focused MERN application implementing common account flows such as registration, login, logout, password reset, and protected routes.
+
+**Tech:** React, Node.js, Express.js, MongoDB, JWT, bcrypt
+
+### 🔑 PassOp
+
+A password manager project built while practicing full-stack JavaScript development and data handling.
+
+**Tech:** JavaScript
+
+---
+
+## 🧠 DSA & Problem Solving
+
+I'm actively improving my DSA and problem-solving skills.
+
+- Preferred language for DSA: **Java**
+- Solving problems on **LeetCode**
+- Learning patterns such as arrays, strings, hashing, two pointers, sliding window, binary search, and more
+- Focusing on understanding the approach instead of memorizing solutions
+
+
+<p>
+  <a href="https://leetcode.com/u/Yuvraj_0911/">
+    <img src="https://img.shields.io/badge/LeetCode-My%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode Profile">
+  </a>
+</p>
+
+---
+
+### 🔥 Current Focus
+
+- MERN Stack
+- Full-stack project development
+- Backend development with Node.js, Express.js, and MongoDB
+- DSA and problem solving with Java
+- Building and improving practical projects
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Yuvraj0904&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="170" alt="GitHub Stats">
+
+<img src="https://streak-stats.demolab.com/?user=Yuvraj0904&theme=tokyonight&hide_border=true" height="170" alt="GitHub Streak">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yuvraj0904&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top Languages">
+
+</div>
+
+---
+
+## 📈 Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Yuvraj0904&theme=tokyo-night&hide_border=true" alt="Contribution Graph">
+</p>
+
+---
+
+## 🌐 Let's Connect
+
+I'm always open to learning, collaborating on projects, discussing development, and connecting with other developers.
+
+<p align="center">
+  <a href="https://linkedin.com/in/yuvraj-singh-1a889a321">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="https://leetcode.com/u/Yuvraj_0911/">
+    <img src="https://img.shields.io/badge/LeetCode-Follow-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode">
+  </a>
+</p>
+
+---
+
+<div align="center">
+
+### 🚀 Build. Solve. Learn. Repeat.
+
+</div>
