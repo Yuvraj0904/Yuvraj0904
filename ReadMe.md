@@ -1,31 +1,44 @@
-## Hey, I’m Yuvraj Singh 👋
+![Yuvraj Singh — Full-stack developer and applied AI](./assets/crimson-sunset.svg)
 
-I build full-stack apps and AI agents. I’m studying computer science at **SRM IST, Kattankulathur** and graduating in **2028**.
+<p align="center">
+  <a href="https://linkedin.com/in/yuvraj-singh-1a889a321"><b>LinkedIn</b></a> &nbsp; / &nbsp;
+  <a href="https://leetcode.com/u/Yuvraj_0911/"><b>LeetCode</b></a> &nbsp; / &nbsp;
+  <a href="https://github.com/Yuvraj0904?tab=repositories"><b>Repositories</b></a>
+</p>
 
-[LinkedIn](https://linkedin.com/in/yuvraj-singh-1a889a321) &nbsp; / &nbsp; [LeetCode](https://leetcode.com/u/Yuvraj_0911/) &nbsp; / &nbsp; [Repositories](https://github.com/Yuvraj0904?tab=repositories)
+I’m Yuvraj, a computer science student at **SRM IST, Kattankulathur · Class of 2028**. I build real-time web apps and AI assistants. Lately I’ve been exploring what an agent should remember after you close the terminal.
 
-### What I’m building
+## Selected work
 
-**[CampusCode](https://github.com/Yuvraj0904/CampusCode)** &nbsp; · &nbsp; React, Node.js, Socket.IO  
-A place for students to share projects, follow classmates and get live feedback on their work.
+### 01 &nbsp; [Personal AI Assistant](https://github.com/Yuvraj0904/Personal-ai-agent)
 
-**[Personal AI Assistant](https://github.com/Yuvraj0904/Personal-ai-agent)** &nbsp; · &nbsp; Python, Gemini, Qdrant  
-A terminal agent with six tools. Tell it your city today and ask about the weather tomorrow.
+Tell it your city once. Restart it tomorrow and ask about the weather. I wrote the [Python loop](https://github.com/Yuvraj0904/Personal-ai-agent/blob/main/main.py) that retrieves the city, picks a tool and turns the result into an answer.
 
-**[DermaGuard AI](https://github.com/Yuvraj0904/skin-lesion-agent)** &nbsp; · &nbsp; FastAPI, OpenCV, PyTorch  
-An educational project for comparing skin photos over time. The research model hasn’t been validated for clinical use.
+`Python` `Gemini` `Pydantic` `Mem0` `Qdrant`
 
-### Tools I use
+### 02 &nbsp; [CampusCode](https://github.com/Yuvraj0904/CampusCode)
 
-<img src="https://skillicons.dev/icons?i=java,js,python,react,tailwind,nodejs,express,fastapi,mongodb,redis,docker,git&amp;perline=12" width="510" alt="Java, JavaScript, Python, React, Tailwind CSS, Node.js, Express, FastAPI, MongoDB, Redis, Docker and Git">
+Students share projects, follow classmates and discuss code. Each student joins a [personal socket room](https://github.com/Yuvraj0904/CampusCode/blob/main/backend/src/socket/socket.js) so feedback reaches the right person in real time.
 
-I’ve solved **350+ DSA problems** mostly in Java. My current system design question comes from my [chat app](https://github.com/Yuvraj0904/chat-app) — how do you keep someone online when they close just one of two tabs?
+`React` `Node.js` `Express` `MongoDB` `Socket.IO`
+
+### 03 &nbsp; [DermaGuard AI](https://github.com/Yuvraj0904/skin-lesion-agent)
+
+My academic project explores how to compare skin photographs taken at different times. The app checks image quality and alignment before showing differences. The [research model](https://github.com/Yuvraj0904/skin-lesion-agent/blob/main/docs/MODEL_CARD.md) is unvalidated and for educational use only.
+
+`FastAPI` `OpenCV` `PyTorch` `LangGraph`
+
+## Skills & practice
+
+I use **Java** for algorithms, **JavaScript** for full-stack development and **Python** for agents and computer vision. I’m studying system design through my [chat app](https://github.com/Yuvraj0904/chat-app), starting with a deceptively simple question. *If you close one of two tabs, how should the app know you’re still online?*
 
 <details>
-<summary><b>Three places to start reading my code</b></summary>
+<summary><b>More of my toolkit and projects</b></summary>
 
-- [How a notification reaches the right student](https://github.com/Yuvraj0904/CampusCode/blob/main/backend/src/socket/socket.js) — JWT verification and per-user Socket.IO rooms.
-- [How the assistant picks its next action](https://github.com/Yuvraj0904/Personal-ai-agent/blob/main/main.py) — a Python loop with Pydantic responses and a five-step limit.
-- [How a public link leads to a private inbox](https://github.com/Yuvraj0904/anonymous-links-maker/blob/main/backend/controllers/feedbackControllers.js) — submitting feedback and retrieving it by owner.
+- **Web** · Vite, Tailwind CSS, REST APIs, JWT, Cloudinary
+- **Data and deployment** · MySQL, Redis, Docker Compose, Nginx, Git
+- **More projects** · [Anonymous Feedback](https://github.com/Yuvraj0904/anonymous-links-maker) · [MERN Authentication](https://github.com/Yuvraj0904/MERN-AUTH-SYSTEM) · [DSA practice](https://github.com/Yuvraj0904/Leetcode)
 
 </details>
+
+![350+ DSA problems solved · 14 public repositories · 6 assistant tools](./assets/silk-stats.svg)
