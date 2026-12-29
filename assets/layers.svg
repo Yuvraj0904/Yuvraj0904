@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 304" width="1200" height="304" role="img" aria-labelledby="title desc">
+<title id="title">Yuvraj Singh · Full-stack and AI development</title>
+<desc id="desc">An exploded view of three layers of a web app, from the React UI to the API and data store.</desc>
+<defs>
+<pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.2" fill="#394c63"/></pattern>
+<linearGradient id="bg"><stop stop-color="#0a1525"/><stop offset="1" stop-color="#142b41"/></linearGradient>
+</defs>
+<rect width="1200" height="304" rx="22" fill="url(#bg)"/>
+<path fill="url(#dots)" d="M620 12h560v280H620z"/>
+<g font-family="DejaVu Sans Mono, monospace" fill="#64efd4" font-size="18">
+<path d="M62 54l10 9-10 9m18 0h16" stroke="#64efd4" stroke-width="4" fill="none"/>
+<text x="114" y="70" letter-spacing="3">YUVRAJ0904</text>
+<text x="56" y="174" font-family="DejaVu Sans, sans-serif" font-size="82" font-weight="700" fill="#f5f8ff" letter-spacing="-4">Yuvraj Singh</text>
+<text x="62" y="240" font-family="DejaVu Sans, sans-serif" font-size="29" fill="#c2d6e8">Full-stack development <tspan fill="#64efd4"> / </tspan> Applied AI</text>
+<path d="M716 92v120m136-178v120m136-62v120" stroke="#7792ac" stroke-dasharray="5 6"/>
+<g transform="translate(852 212)" stroke="#ffbc72" stroke-width="2" stroke-linejoin="round">
+<path d="M-136 0l136-56L136 0v12L0 68l-136-56Z" fill="#11233b"/>
+<path d="M-136 0l136-56L136 0 0 56Z" fill="#ffbc72" fill-opacity=".24"/>
+<path d="M0 56v12M136 0h49" fill="none"/><circle cx="185" cy="0" r="4" fill="#ffbc72"/>
+<text x="202" y="7" fill="#ffbc72" stroke="none" font-size="20" font-weight="bold">DATA</text></g><g transform="translate(852 151)" stroke="#a99aff" stroke-width="2" stroke-linejoin="round">
+<path d="M-136 0l136-56L136 0v12L0 68l-136-56Z" fill="#11233b"/>
+<path d="M-136 0l136-56L136 0 0 56Z" fill="#a99aff" fill-opacity=".24"/>
+<path d="M0 56v12M136 0h49" fill="none"/><circle cx="185" cy="0" r="4" fill="#a99aff"/>
+<text x="202" y="7" fill="#a99aff" stroke="none" font-size="20" font-weight="bold">API</text></g><g transform="translate(852 90)" stroke="#64efd4" stroke-width="2" stroke-linejoin="round">
+<path d="M-136 0l136-56L136 0v12L0 68l-136-56Z" fill="#11233b"/>
+<path d="M-136 0l136-56L136 0 0 56Z" fill="#64efd4" fill-opacity=".24"/>
+<path d="M0 56v12M136 0h49" fill="none"/><circle cx="185" cy="0" r="4" fill="#64efd4"/>
+<text x="202" y="7" fill="#64efd4" stroke="none" font-size="20" font-weight="bold">UI</text></g>
+<g transform="matrix(1 .41 -1 .41 852 90)" stroke="#99ffef" stroke-width="3.5" fill="none">
+<rect x="-44" y="-34" width="88" height="68" rx="6"/><path d="M-44-16h88M-29-25h4m6 0h4m6 0h4M-27-5v25M-15-5h43M-15 8h30"/></g></g></svg>
