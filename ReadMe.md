@@ -1,185 +1,58 @@
-<div align="center">
-
-# Hi, I'm Yuvraj Singh 👋
-
-### Full Stack Developer | MERN | DSA | Building Real-World Projects
-
-<p>
-  <a href="https://github.com/Yuvraj0904">
-    <img src="https://komarev.com/ghpvc/?username=Yuvraj0904&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views">
-  </a>
-</p>
-
-<p>
-  <a href="https://linkedin.com/in/yuvraj-singh-1a889a321">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://leetcode.com/u/Yuvraj_0911/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode">
-  </a>
-  <a href="https://github.com/Yuvraj0904">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-</p>
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-I'm a Computer Science student focused on becoming a strong **Full Stack Developer** and software engineer.
-
-- 🔭 Currently building **full-stack web applications**
-- 🌱 Working with the **MERN stack**
-- 🧠 Practicing **DSA and problem solving**, with Java as my preferred language 
-- 🚀 Building progressively larger projects to strengthen my development skills
-- 🤖 Exploring **AI/ML** alongside web development
-- ⚙️ Interested in backend development, REST APIs, authentication, databases, and real-time applications
-
-> **Consistency beats intensity. Build, solve, learn, repeat.**
-
----
-
-## 🛠️ Tech Stack
-
-### Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=java,cpp,js,python" alt="Languages">
-</p>
-
-### Frontend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap" alt="Frontend">
-</p>
-
-### Backend & Database
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" alt="Backend and Database">
-</p>
-
-### Tools & Technologies
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode" alt="Tools">
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT">
-  <img src="https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socket.io&logoColor=white" alt="Socket.IO">
-  <img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white" alt="Mongoose">
-  <img src="https://img.shields.io/badge/REST%20API-02569B?style=for-the-badge" alt="REST API">
-</p>
-
----
-
-## 🚀 Featured Projects
-
-### 💬 Real-Time Chat App
-
-A full-stack real-time chat application built to practice authentication, database integration, REST APIs, and real-time communication.
-
-**Tech:** React, Node.js, Express.js, MongoDB, Socket.IO, JWT
-
-- Real-time messaging
-- User authentication
-- Persistent chat data
-- Full-stack client/server architecture
-- Deployed project
-
-### 🎓 CampusCode
-
-A student-focused platform where students can share coding projects, hackathons, and technical content.
-
-**Tech:** React, Node.js, Express.js, MongoDB, JWT, Cloudinary
-
-The project focuses on authentication, posts, comments, likes, categories/tags, search, profiles, image uploads, and student-oriented features.
-
-
-### 🔐 MERN Authentication System
-
-An authentication-focused MERN application implementing common account flows such as registration, login, logout, password reset, and protected routes.
-
-**Tech:** React, Node.js, Express.js, MongoDB, JWT, bcrypt
-
-### 🔑 PassOp
-
-A password manager project built while practicing full-stack JavaScript development and data handling.
-
-**Tech:** JavaScript
-
----
-
-## 🧠 DSA & Problem Solving
-
-I'm actively improving my DSA and problem-solving skills.
-
-- Preferred language for DSA: **Java**
-- Solving problems on **LeetCode**
-- Learning patterns such as arrays, strings, hashing, two pointers, sliding window, binary search, and more
-- Focusing on understanding the approach instead of memorizing solutions
-
-
-<p>
-  <a href="https://leetcode.com/u/Yuvraj_0911/">
-    <img src="https://img.shields.io/badge/LeetCode-My%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode Profile">
-  </a>
-</p>
-
----
-
-### 🔥 Current Focus
-
-- MERN Stack
-- Full-stack project development
-- Backend development with Node.js, Express.js, and MongoDB
-- DSA and problem solving with Java
-- Building and improving practical projects
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Yuvraj0904&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="170" alt="GitHub Stats">
-
-<img src="https://streak-stats.demolab.com/?user=Yuvraj0904&theme=tokyonight&hide_border=true" height="170" alt="GitHub Streak">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yuvraj0904&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top Languages">
-
-</div>
-
----
-
-## 📈 Contribution Graph
+![Yuvraj Singh • Full-stack development and applied AI](./assets/layers.svg)
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Yuvraj0904&theme=tokyo-night&hide_border=true" alt="Contribution Graph">
+  <a href="https://linkedin.com/in/yuvraj-singh-1a889a321"><b>LinkedIn</b></a> &nbsp; · &nbsp;
+  <a href="https://leetcode.com/u/Yuvraj_0911/"><b>LeetCode</b></a> &nbsp; · &nbsp;
+  <a href="https://github.com/Yuvraj0904?tab=repositories"><b>All repositories</b></a>
 </p>
 
----
+I’m Yuvraj, a **Computer Science student at SRM IST, Kattankulathur** (Class of 2028). I build web apps with React and Node.js, and I use Python to experiment with AI agents and computer vision.
 
-## 🌐 Let's Connect
+My favorite part of a project is figuring out what happens after a click or a prompt. How does a notification reach the right student? How does an assistant remember my city after a restart? Here’s where I worked through those questions.
 
-I'm always open to learning, collaborating on projects, discussing development, and connecting with other developers.
+## Selected projects
 
-<p align="center">
-  <a href="https://linkedin.com/in/yuvraj-singh-1a889a321">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://leetcode.com/u/Yuvraj_0911/">
-    <img src="https://img.shields.io/badge/LeetCode-Follow-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode">
-  </a>
-</p>
+### [Personal AI Assistant](https://github.com/Yuvraj0904/Personal-ai-agent) · Python, Gemini, Mem0, Qdrant
 
----
+Ask *“What’s the weather in my city?”* after restarting the terminal. The assistant retrieves a saved city, picks a weather tool and uses the result to answer. I wrote the decision loop in Python so I could follow every tool call and observation.
 
-<div align="center">
+[Read the loop](https://github.com/Yuvraj0904/Personal-ai-agent/blob/main/main.py) · [Explore the six tools](https://github.com/Yuvraj0904/Personal-ai-agent/blob/main/tools.py) · [See how memory works](https://github.com/Yuvraj0904/Personal-ai-agent/blob/main/memory.py)
 
-### 🚀 Build. Solve. Learn. Repeat.
+### [CampusCode](https://github.com/Yuvraj0904/CampusCode) · React, Express, MongoDB, Socket.IO
 
-</div>
+A developer community for students to publish projects, ask questions and find collaborators. I connected a personalized feed, project submissions and reputation badges with live notifications. Each signed-in user joins a dedicated socket room.
+
+[Try CampusCode](https://campuscode-frontend.onrender.com) · [Inspect the socket handshake](https://github.com/Yuvraj0904/CampusCode/blob/main/backend/src/socket/socket.js) · [Browse the post routes](https://github.com/Yuvraj0904/CampusCode/blob/main/backend/src/routes/post.route.js)
+
+### [DermaGuard AI](https://github.com/Yuvraj0904/skin-lesion-agent) · React, Node.js, FastAPI, PyTorch
+
+My academic project pairs a photo timeline with image-quality checks, side-by-side comparisons and educational PDF reports. The research work explores EfficientNet-B0 on smartphone images, with patients kept separate across data splits. **Model validation is pending.** The prototype is for education only.
+
+[Explore the architecture](https://github.com/Yuvraj0904/skin-lesion-agent/blob/main/docs/ARCHITECTURE.md) · [Read the model card](https://github.com/Yuvraj0904/skin-lesion-agent/blob/main/docs/MODEL_CARD.md)
+
+## More builds
+
+| Project | What I practiced |
+| --- | --- |
+| [Real-Time Chat](https://github.com/Yuvraj0904/chat-app) | Broadcasting to a room, routing one-to-one messages and tracking online users |
+| [Anonymous Feedback](https://github.com/Yuvraj0904/anonymous-links-maker) | Separating public submissions from a private inbox behind Nginx |
+| [MERN Authentication](https://github.com/Yuvraj0904/MERN-AUTH-SYSTEM) | Email verification, password recovery and protected routes |
+| [PassOp](https://github.com/Yuvraj0904/PassOp) | Building a JavaScript interface for managing saved entries |
+
+## My toolkit
+
+| Area | Technologies |
+| --- | --- |
+| Languages | Java · JavaScript · Python · C++ · SQL |
+| Web interfaces | React · Vite · Tailwind CSS · HTML · CSS · Bootstrap |
+| APIs and real-time apps | Node.js · Express · FastAPI · REST · Socket.IO · JWT |
+| Data and infrastructure | MongoDB · Mongoose · MySQL · Redis · Docker Compose · Nginx · Cloudinary |
+| AI and retrieval | Gemini · OpenAI SDK · Pydantic · Mem0 · Qdrant · LangGraph |
+| Image processing and ML | OpenCV · PyTorch · transfer learning |
+| Development | Git · GitHub · Postman · Docker · Linux |
+
+## What I’m learning
+
+I’ve solved **350+ data structures and algorithms problems**, primarily in Java. I’m now studying system design through questions from my own projects, starting with how to keep chat presence accurate when one user opens multiple tabs.
+
+[DSA practice](https://github.com/Yuvraj0904/Leetcode) · [Connect on LinkedIn](https://linkedin.com/in/yuvraj-singh-1a889a321)
