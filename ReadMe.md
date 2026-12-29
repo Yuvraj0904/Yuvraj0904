@@ -1,58 +1,31 @@
-![Yuvraj Singh • Full-stack development and applied AI](./assets/layers.svg)
+## Hey, I’m Yuvraj Singh 👋
 
-<p align="center">
-  <a href="https://linkedin.com/in/yuvraj-singh-1a889a321"><b>LinkedIn</b></a> &nbsp; · &nbsp;
-  <a href="https://leetcode.com/u/Yuvraj_0911/"><b>LeetCode</b></a> &nbsp; · &nbsp;
-  <a href="https://github.com/Yuvraj0904?tab=repositories"><b>All repositories</b></a>
-</p>
+I build full-stack apps and AI agents. I’m studying computer science at **SRM IST, Kattankulathur** and graduating in **2028**.
 
-I’m Yuvraj, a **Computer Science student at SRM IST, Kattankulathur** (Class of 2028). I build web apps with React and Node.js, and I use Python to experiment with AI agents and computer vision.
+[LinkedIn](https://linkedin.com/in/yuvraj-singh-1a889a321) &nbsp; / &nbsp; [LeetCode](https://leetcode.com/u/Yuvraj_0911/) &nbsp; / &nbsp; [Repositories](https://github.com/Yuvraj0904?tab=repositories)
 
-My favorite part of a project is figuring out what happens after a click or a prompt. How does a notification reach the right student? How does an assistant remember my city after a restart? Here’s where I worked through those questions.
+### What I’m building
 
-## Selected projects
+**[CampusCode](https://github.com/Yuvraj0904/CampusCode)** &nbsp; · &nbsp; React, Node.js, Socket.IO  
+A place for students to share projects, follow classmates and get live feedback on their work.
 
-### [Personal AI Assistant](https://github.com/Yuvraj0904/Personal-ai-agent) · Python, Gemini, Mem0, Qdrant
+**[Personal AI Assistant](https://github.com/Yuvraj0904/Personal-ai-agent)** &nbsp; · &nbsp; Python, Gemini, Qdrant  
+A terminal agent with six tools. Tell it your city today and ask about the weather tomorrow.
 
-Ask *“What’s the weather in my city?”* after restarting the terminal. The assistant retrieves a saved city, picks a weather tool and uses the result to answer. I wrote the decision loop in Python so I could follow every tool call and observation.
+**[DermaGuard AI](https://github.com/Yuvraj0904/skin-lesion-agent)** &nbsp; · &nbsp; FastAPI, OpenCV, PyTorch  
+An educational project for comparing skin photos over time. The research model hasn’t been validated for clinical use.
 
-[Read the loop](https://github.com/Yuvraj0904/Personal-ai-agent/blob/main/main.py) · [Explore the six tools](https://github.com/Yuvraj0904/Personal-ai-agent/blob/main/tools.py) · [See how memory works](https://github.com/Yuvraj0904/Personal-ai-agent/blob/main/memory.py)
+### Tools I use
 
-### [CampusCode](https://github.com/Yuvraj0904/CampusCode) · React, Express, MongoDB, Socket.IO
+<img src="https://skillicons.dev/icons?i=java,js,python,react,tailwind,nodejs,express,fastapi,mongodb,redis,docker,git&amp;perline=12" width="510" alt="Java, JavaScript, Python, React, Tailwind CSS, Node.js, Express, FastAPI, MongoDB, Redis, Docker and Git">
 
-A developer community for students to publish projects, ask questions and find collaborators. I connected a personalized feed, project submissions and reputation badges with live notifications. Each signed-in user joins a dedicated socket room.
+I’ve solved **350+ DSA problems** mostly in Java. My current system design question comes from my [chat app](https://github.com/Yuvraj0904/chat-app) — how do you keep someone online when they close just one of two tabs?
 
-[Try CampusCode](https://campuscode-frontend.onrender.com) · [Inspect the socket handshake](https://github.com/Yuvraj0904/CampusCode/blob/main/backend/src/socket/socket.js) · [Browse the post routes](https://github.com/Yuvraj0904/CampusCode/blob/main/backend/src/routes/post.route.js)
+<details>
+<summary><b>Three places to start reading my code</b></summary>
 
-### [DermaGuard AI](https://github.com/Yuvraj0904/skin-lesion-agent) · React, Node.js, FastAPI, PyTorch
+- [How a notification reaches the right student](https://github.com/Yuvraj0904/CampusCode/blob/main/backend/src/socket/socket.js) — JWT verification and per-user Socket.IO rooms.
+- [How the assistant picks its next action](https://github.com/Yuvraj0904/Personal-ai-agent/blob/main/main.py) — a Python loop with Pydantic responses and a five-step limit.
+- [How a public link leads to a private inbox](https://github.com/Yuvraj0904/anonymous-links-maker/blob/main/backend/controllers/feedbackControllers.js) — submitting feedback and retrieving it by owner.
 
-My academic project pairs a photo timeline with image-quality checks, side-by-side comparisons and educational PDF reports. The research work explores EfficientNet-B0 on smartphone images, with patients kept separate across data splits. **Model validation is pending.** The prototype is for education only.
-
-[Explore the architecture](https://github.com/Yuvraj0904/skin-lesion-agent/blob/main/docs/ARCHITECTURE.md) · [Read the model card](https://github.com/Yuvraj0904/skin-lesion-agent/blob/main/docs/MODEL_CARD.md)
-
-## More builds
-
-| Project | What I practiced |
-| --- | --- |
-| [Real-Time Chat](https://github.com/Yuvraj0904/chat-app) | Broadcasting to a room, routing one-to-one messages and tracking online users |
-| [Anonymous Feedback](https://github.com/Yuvraj0904/anonymous-links-maker) | Separating public submissions from a private inbox behind Nginx |
-| [MERN Authentication](https://github.com/Yuvraj0904/MERN-AUTH-SYSTEM) | Email verification, password recovery and protected routes |
-| [PassOp](https://github.com/Yuvraj0904/PassOp) | Building a JavaScript interface for managing saved entries |
-
-## My toolkit
-
-| Area | Technologies |
-| --- | --- |
-| Languages | Java · JavaScript · Python · C++ · SQL |
-| Web interfaces | React · Vite · Tailwind CSS · HTML · CSS · Bootstrap |
-| APIs and real-time apps | Node.js · Express · FastAPI · REST · Socket.IO · JWT |
-| Data and infrastructure | MongoDB · Mongoose · MySQL · Redis · Docker Compose · Nginx · Cloudinary |
-| AI and retrieval | Gemini · OpenAI SDK · Pydantic · Mem0 · Qdrant · LangGraph |
-| Image processing and ML | OpenCV · PyTorch · transfer learning |
-| Development | Git · GitHub · Postman · Docker · Linux |
-
-## What I’m learning
-
-I’ve solved **350+ data structures and algorithms problems**, primarily in Java. I’m now studying system design through questions from my own projects, starting with how to keep chat presence accurate when one user opens multiple tabs.
-
-[DSA practice](https://github.com/Yuvraj0904/Leetcode) · [Connect on LinkedIn](https://linkedin.com/in/yuvraj-singh-1a889a321)
+</details>
